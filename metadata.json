@@ -1,0 +1,6 @@
+{
+  "name": "VISUAL-IXE — Digital Second Self",
+  "description": "VISUAL-IXE by Orbitseize Studios is an evolving digital counterpart designed to understand your identity, thoughts, experiences, interests, and ambitions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
