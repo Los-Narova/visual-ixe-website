@@ -29,9 +29,9 @@ export function FounderPage() {
             <div className="md:col-span-5">
               <div className="rounded-2xl overflow-hidden bg-[#F5F9FD] border border-[rgba(23,62,112,0.12)]">
                 <img
-                  src="/images/founder-arnav.webp"
+                  src="/images/founder-arnav.jpg"
                   alt="Arnav Chaudhary, known as LOS NAROVA, founder of ORBITSEIZE STUDIOS"
-                  className="w-full aspect-[4/5] object-cover object-center"
+                  className="w-full aspect-[4/5] object-cover object-top"
                   loading="eager"
                 />
                 <div className="p-5 text-center">
