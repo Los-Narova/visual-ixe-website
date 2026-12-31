@@ -13,7 +13,6 @@ import {
   Shield,
   Layers as LayersIcon,
   ChevronRight,
-  User,
 } from 'lucide-react';
 
 export function HomePage() {
@@ -626,54 +625,40 @@ export function HomePage() {
       </section>
 
       {/* SECTION 9 — FOUNDER PREVIEW */}
-      <section className="py-20 md:py-28 bg-white/50 backdrop-blur-sm border-y border-[rgba(23,62,112,0.12)]">
-        <div className="max-w-5xl mx-auto px-6">
-          <div className="grid grid-cols-1 md:grid-cols-12 gap-10 items-center">
-            {/* Reserved Portrait Area */}
-            <div className="md:col-span-5">
-              <div className="aspect-4/5 rounded-3xl bg-gradient-to-br from-white/75 to-[#EAF5FF]/70 backdrop-blur-sm border border-white/70 shadow-[0_14px_36px_rgba(23,62,112,0.10)] flex flex-col items-center justify-center p-8 text-center">
-                <div className="w-20 h-20 rounded-full bg-white/80 border border-[rgba(23,62,112,0.12)] flex items-center justify-center text-[#2865AD] mb-4 shadow-2xs">
-                  <User className="w-10 h-10 stroke-[1.5]" />
-                </div>
-                <div className="text-xs font-semibold text-[#172B45] uppercase tracking-wider">
-                  Founder Reserved Space
-                </div>
-                <div className="text-xs text-[#4E6A8C] mt-1">
-                  Orbitseize Studios Leadership
-                </div>
-              </div>
-            </div>
+    
+{/* SECTION 9 — STUDIO PERSPECTIVE */}
+<section className="py-20 md:py-28 bg-white/50 backdrop-blur-sm border-y border-[rgba(23,62,112,0.12)]">
+  <div className="max-w-3xl mx-auto px-6 text-center space-y-5">
+    <span className="text-xs font-semibold uppercase tracking-wider text-[#2865AD]">
+      Studio Perspective
+    </span>
 
-            {/* Founder Philosophy & Note */}
-            <div className="md:col-span-7 space-y-5">
-              <span className="text-xs font-semibold uppercase tracking-wider text-[#2865AD]">
-                Studio Perspective
-              </span>
-              <h2 className="text-3xl font-bold tracking-tight text-[#172B45]">
-                "Technology Must Elevate Self-Perception."
-              </h2>
-              <div className="space-y-4 text-sm text-[#4E6A8C] leading-relaxed">
-                <p>
-                  At Orbitseize Studios, we believe the next era of digital computing is not about algorithmic speed or automating human presence away. It is about crafting profound tools for human introspection.
-                </p>
-                <p>
-                  VISUAL-IXE was designed to be the antidote to technological fragmentation. A digital Second Self that quietly listens, organizes your genuine intentions, and supports your personal evolution with uncompromising elegance.
-                </p>
-              </div>
-              <div className="pt-2">
-                <Link
-                  href="/founder"
-                  className="inline-flex items-center gap-1.5 text-sm font-semibold text-[#2865AD] hover:text-[#173E70]"
-                >
-                  <span>Read the Studio Philosophy & Founder Perspective</span>
-                  <ArrowRight className="w-4 h-4" />
-                </Link>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
+    <h2 className="text-3xl font-bold tracking-tight text-[#172B45]">
+      "Technology Must Elevate Self-Perception."
+    </h2>
 
+    <div className="space-y-4 text-sm text-[#4E6A8C] leading-relaxed">
+      <p>
+        At Orbitseize Studios, we believe the next era of digital computing is not about algorithmic speed or automating human presence away. It is about crafting profound tools for human introspection.
+      </p>
+
+      <p>
+        VISUAL-IXE was designed to be the antidote to technological fragmentation. A digital Second Self that quietly listens, organizes your genuine intentions, and supports your personal evolution with uncompromising elegance.
+      </p>
+    </div>
+
+    <div className="pt-2">
+      <Link
+        href="/founder"
+        className="inline-flex items-center justify-center gap-1.5 text-sm font-semibold text-[#2865AD] hover:text-[#173E70]"
+      >
+        <span>Read the Studio Philosophy & Founder Perspective</span>
+        <ArrowRight className="w-4 h-4" />
+      </Link>
+    </div>
+  </div>
+</section>
+```
       {/* SECTION 10 — CALL TO ACTION */}
       <section className="relative overflow-hidden py-20 md:py-28 bg-gradient-to-br from-[#173E70] via-[#1D4E86] to-[#2865AD] text-white text-center">
         <div aria-hidden="true" className="absolute -top-32 right-[8%] h-80 w-80 rounded-full bg-white/10 blur-3xl" />
